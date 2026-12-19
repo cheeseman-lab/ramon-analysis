@@ -1,3 +1,4 @@
 [submodule "brieflow"]
 	path = brieflow
-	url = https://github.com/cheeseman-lab/brieflow.git
+	url = https://github.com/EdenYifrach/brieflow.git
+	branch = ramon_brieflow_adapt
